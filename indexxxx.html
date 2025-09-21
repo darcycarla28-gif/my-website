@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kigali Digital Technology</title>
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Swiper.js for slider -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+  <!-- Icons (FontAwesome) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="logo">
+      <img src="logo.jpg" alt="Kigali Digital Technology Logo">
+    </div>
+    <nav>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#services">Our Services</a></li>
+        <li><a href="#portfolio">Portfolio</a></li>
+        <li><a href="#contact">Contact Us</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Slider -->
+  <section id="home" class="hero">
+    <div class="swiper mySwiper">
+      <div class="swiper-wrapper">
+        <div class="swiper-slide">
+          <img src="images/image1.jpg" alt="Tech Slide 1">
+          <div class="hero-text">
+            <h1>Digital Surveillance Installation</h1>
+            <p>Smart digital cameras for your safety</p>
+            <a href="#services" class="btn">Get Started</a>
+          </div>
+        </div>
+        <div class="swiper-slide">
+          <img src="images/image2.jpg" alt="Tech Slide 2">
+          <div class="hero-text">
+            <h1>New computers and Repair Services</h1>
+            <p>Get the best computers with trusted repairs</p>
+            <a href="#services" class="btn">Explore</a>
+          </div>
+        </div>
+        <div class="swiper-slide">
+          <img src="images/image7.jpg" alt="Tech Slide 3">
+          <div class="hero-text">
+            <h1>Creative Branding Solutions</h1>
+            <p>Transforming ideas into powerful brands</p>
+            <a href="#contact" class="btn">Contact Us</a>
+          </div>
+        </div>
+      </div>
+      <!-- Slider navigation -->
+      <div class="swiper-button-next"></div>
+      <div class="swiper-button-prev"></div>
+      <div class="swiper-pagination"></div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="about">
+    <h2>Welcome To Our Website</h2>
+    <p>We provide innovative technology solutions for businesses and individuals. At Kigali Digital Technology, we are committed to excellence.</p>
+
+    <div class="about-boxes">
+      <div class="box">
+        <i class="fa-solid fa-history"></i>
+        <h3>Our Story</h3>
+        <p>Kigali Digital Technology was founded to provide innovative digital solutions that help businesses
+          grow and thrive in the digital era.</p>
+      </div>
+      <div class="box">
+        <i class="fa-solid fa-bullseye"></i>
+        <h3>Our Mission</h3>
+        <p>To empower businesses with cutting-edge digital solutions,making technology simple,effective and
+          accessible.</p>
+      </div>
+      <div class="box">
+        <i class="fa-solid fa-eye"></i>
+        <h3>Our Vision</h3>
+        <p>To be leading digital technology partner in Rwanda,driving innovation and growth for businesses 
+          everywhere.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section id="services" class="services">
+    <h2>Our Services</h2>
+    <div class="service-grid">
+      <div class="service"><i class="fa-solid fa-code"></i> Web Development</div>
+      <div class="service"><i class="fa-solid fa-gamepad"></i> Game Development</div>
+      <div class="service"><i class="fa-solid fa-mobile-screen"></i> App Development</div>
+      <div class="service"><i class="fa-solid fa-laptop"></i> Desktop Applications</div>
+      <div class="service"><i class="fa-brands fa-wordpress"></i> WordPress Themes</div>
+      <div class="service"><i class="fa-solid fa-plug"></i> Support & IT</div>
+    </div>
+  </section>
+
+  <!-- Portfolio Section -->
+  <section id="portfolio" class="portfolio">
+    <h2>Our Portfolio</h2>
+    <div class="portfolio-grid">
+      <img src="portfolio1.jpg" alt="">
+      <img src="portfolio2.jpg" alt="">
+      <img src="portfolio3.jpg" alt="">
+      <img src="portfolio4.jpg" alt="">
+      <img src="portfolio5.jpg" alt="">
+      <img src="portfolio6.jpg" alt="">
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Kigali Digital Technology. All Rights Reserved.</p>
+  </footer>
+
+  <script>
+    // Swiper slider init
+    var swiper = new Swiper(".mySwiper", {
+      loop: true,
+      pagination: {
+        el: ".swiper-pagination",
+        clickable: true,
+      },
+      navigation: {
+        nextEl: ".swiper-button-next",
+        prevEl: ".swiper-button-prev",
+      },
+      autoplay: {
+        delay: 4000,
+      },
+    });
+  </script>
+</body>
+</html>
+
+
+ 
